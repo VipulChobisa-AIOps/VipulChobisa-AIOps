@@ -1,71 +1,92 @@
 # Hi there, I'm Vipul Kumar Chobisa 👋
 
 <p align="center">
-  <a href="https://askforwrite.in">
-    <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=800&size=26&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=750&lines=Founder+%26+Chief+AI+Systems+Architect;Architect+of+Autonomous+AI+Company+Operating+Systems;Pioneering+0%25-Fee+Sovereign+Payment+Rails;Building+the+Future+of+Agentic+Commerce" alt="Typing SVG" />
+  <a href="https://os.askforwrite.com/">
+    <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=800&size=26&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=780&lines=Founder+%26+Chief+AI-Ops+Systems+Architect;Creator+of+AskforWrite+AI+Company+OS+(os.askforwrite.com);4+AI+Clusters+%E2%80%A2+ECDSA+P-256+Ledger+%E2%80%A2+0%25-Fee+DirectPay;Bridging+Computer+Engineering+%26+Operations+at+Scale" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Founder-AskforWrite%20AI%20Solutions-6366F1?style=for-the-badge&logo=rocket" alt="Founder" />
-  <img src="https://img.shields.io/badge/Specialty-Autonomous%20AI%20Fleets%20%26%20Cryptographic%20Ledgers-10B981?style=for-the-badge" alt="Specialty" />
-  <img src="https://img.shields.io/badge/Location-India-FF9933?style=for-the-badge&logo=google-maps&logoColor=white" alt="Location" />
+  <a href="https://os.askforwrite.com/"><img src="https://img.shields.io/badge/Live%20Platform-os.askforwrite.com-4F46E5?style=for-the-badge&logo=rocket&logoColor=white" alt="Live OS" /></a>
+  <a href="https://vipulchobisa-aiops.github.io/personal-portfolio-web/"><img src="https://img.shields.io/badge/Portfolio-Interactive%20Dossier-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://os.askforwrite.com/legal/declaration"><img src="https://img.shields.io/badge/MSME%20Udyam-UDYAM--RJ--14--0018404-10B981?style=for-the-badge" alt="MSME Udyam" /></a>
+  <img src="https://img.shields.io/badge/Production%20QA-773%2B%20Tests%20Passing-22C55E?style=for-the-badge&logo=pytest&logoColor=white" alt="Tests Passing" />
 </p>
 
 ---
 
 ### 👨‍💻 Executive Bio
 
-I am an **Autonomous AI Systems Architect and Software Engineer**. I design and build self-operating enterprise AI systems, sovereign direct payment infrastructures, and multi-agent commercial ecosystems that enable solo founders to run fully autonomous, multi-million rupee digital corporations.
+I am an **AI-Ops Systems Architect, Full-Stack Software Engineer, and Operations Strategist** (**B.Tech in Computer Engineering** + **MBA in Operations & Production Management**). I design, build, and deploy governed multi-agent enterprise AI operating systems, zero-fee sovereign payment rails, vertical supply-chain AI engines, and answer-engine-optimized digital ecosystems.
 
-* 🚀 **Founder & Chief AI Systems Architect** at **[AskforWrite AI Solutions](https://askforwrite.in)**.
-* 🏛️ **Creator of AFW DirectPay**: Sovereign zero-fee payment gateway uniting UPI instant dynamic SVG QR codes, direct bank wire proformas, and self-custodial Web3 USDC/USDT settlements.
-* 🔐 **Pioneer of Cryptographic AI Governance**: Immutable operational transparency utilizing **ECDSA NIST P-256 Merkle DAG** trust blocks.
-* 🌐 **Publisher & Media Network Operator**: Overseeing high-authority digital publications across AI, EdTech, and Career Intelligence.
-
----
-
-### 🌟 Flagship System: AskforWrite AI Company OS (v2.0 Sovereign Edition)
-
-[![AskforWrite AI Company OS](https://img.shields.io/badge/GitHub%20Repository-askforwrite--ai--company--os-blueviolet?style=for-the-badge&logo=github)](https://github.com/VipulChobisa-AIOps/askforwrite-ai-company-os)
-
-An enterprise-grade, single-person autonomous company operating system featuring:
-
-* **24/7 Autonomous SDR Shift Scheduler**: Keyless DuckDuckGo live discovery with zero mock domains, real-time website SEO/GEO audits, and automated outreach dispatch.
-* **AFW DirectPay (0% Intermediary Fee)**: Instant UPI QR (`ask4write@icici`), direct ICICI Bank Ltd wires, and global Web3 USDC/USDT rails on Polygon, Base, and Solana.
-* **2026 SEO, GEO & AIO Engine**: Dynamic Schema.org JSON-LD, `/llms.txt` crawler manifests for SearchGPT & Perplexity, and omnichannel social generation.
-* **ECDSA NIST P-256 Merkle Ledger**: Cryptographically verifiable task execution, payment verification, and automated tenant provisioning.
-* **325 / 325 Passing Tests**: 100% green test coverage and 0 linting errors in strict production compliance.
-
-```
-┌─────────────────────────────────────────────────────────────────────────────┐
-│                       ASKFORWRITE AI COMPANY OS v2.0                        │
-│           Autonomous Agent Fleet • Sovereign Rails • Cryptographic Ledger    │
-└─────────────────────────────────────────────────────────────────────────────┘
-                                       │
-     ┌─────────────────────────────────┼─────────────────────────────────┐
-     ▼                                 ▼                                 ▼
-┌────────────────────────┐  ┌────────────────────────┐  ┌────────────────────────┐
-│  Autonomous SDR Engine │  │  AFW DirectPay (0% Fee)│  │ NIST P-256 Trust Chain │
-├────────────────────────┤  ├────────────────────────┤  ├────────────────────────┤
-│ • Zero-Mock Discovery  │  │ • 🇮🇳 UPI: Instant SVG QR│ │ • Immutable Merkle DAG │
-│ • Live SEO/GEO Audits  │  │ • 🏛️ ICICI Wire Proforma│ │ • Instant Tenant Prov  │
-│ • Omnichannel SDR      │  │ • 🌐 Web3 USDC (Polygon)│ │ • Audit Certificates  │
-└────────────────────────┘  └────────────────────────┘  └────────────────────────┘
-```
+* 🚀 **Founder & Chief AI Systems Architect** at **[ASKFORWRITE](https://os.askforwrite.com/)** (Registered MSME, Government of India — `UDYAM-RJ-14-0018404`).
+* 🧠 **Architect of AskforWrite AI Company OS (Live Production)**: Governed multi-agent B2B & SMB operating system spanning **4 functional AI clusters**, **5 clustered subscription tiers**, **16 modular commercial SKUs**, and **5 production vertical AI engines**.
+* 🏛️ **Creator of AFW DirectPay (0% Gateway Fee)**: ISO/IEC 18004 Instant UPI QR (`ask4write@icici`), Direct ICICI Bank Wire proformas, and self-custodial Web3 USDC/USDT settlements (Polygon, Base, Solana) alongside Razorpay & PayPal.
+* 🔐 **Cryptographic AI Governance & Strict BYOK Isolation**: Human-in-the-Loop (HITL) approval gates, emergency kill-switches, multi-tenant `org_id` RBAC isolation, zero-markup BYOK Gemini isolation, and an **ECDSA NIST P-256 Merkle Trust Ledger**.
+* 🌐 **2026 SEO / AIO / GEO Engineering**: Google Search Console verified (`30/30` canonical sitemap URLs), public SSR landing architecture, `/llms.txt` + `/llms-full.txt`, and unified Schema.org `@graph` across the AskforWrite web ecosystem.
 
 ---
 
-### 🌐 Digital Media Network & Web Properties
+### 🌟 Flagship Completed Project: AskforWrite AI Company OS (Live Production)
 
-I actively own, operate, and syndicate high-impact digital properties powered by autonomous AI content pipelines:
+<p align="left">
+  <a href="https://os.askforwrite.com/"><img src="https://img.shields.io/badge/Live%20OS-https%3A%2F%2Fos.askforwrite.com-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live OS" /></a>
+  <a href="https://os.askforwrite.com/services"><img src="https://img.shields.io/badge/Clustered%20Pricing-16%20Modular%20SKUs-10B981?style=for-the-badge" alt="Clustered Pricing" /></a>
+  <a href="https://github.com/VipulChobisa-AIOps/askforwrite-ai-company-os"><img src="https://img.shields.io/badge/Source%20Code-askforwrite--ai--company--os-1F2937?style=for-the-badge&logo=github" alt="Repository" /></a>
+</p>
 
-| Property | Domain | Core Focus & Niche |
+An end-to-end, production-verified multi-agent Company OS deployed live on Render + pooled PostgreSQL:
+
+| Capability Cluster | Production Engines & Deliverables | Subscription Tier Mapping |
 |---|---|---|
-| **AskforWrite AI** | [askforwrite.in](https://askforwrite.in) | Enterprise AI Operating Systems, Sovereign B2B Solutions & Commerce |
-| **The AI Scene** | [theaiscene.in](https://theaiscene.in) | Generative AI breakthroughs, LLM Benchmarks & Applied Machine Intelligence |
-| **CareerSathi** | [careersathi.in](https://careersathi.in) | AI Career Pathways, Professional Upskilling & Workforce Transitions |
-| **EduTechGuide** | [edutechguide.in](https://edutechguide.in) | Next-Gen Learning Platforms, EdTech Systems & Academic Analytics |
+| **Cluster 1 — Content, SEO & Creative Studio** | 4-Site WordPress HITL SEO/GEO Copilot, Pixel AI Creative Studio (1:1 / 9:16 / 16:9), Omnichannel 7-Channel Campaigns, ASK4 Research | **Launch** (₹2,999/mo · $39) |
+| **Cluster 2 — Sales, Discovery & AI Closer** | Keyless Live SMB Discovery, 60-Second Opportunity Gap Scanner, Evidence Briefs, 24/7 WhatsApp & Web AI Sales Closer | **Growth Suite** (₹6,999/mo · $89 — Clusters 1+2) |
+| **Cluster 3 — Field Ops, Logistics & Vertical AI** | **Warehouse StockSense AI** (ABC-XYZ/EOQ/ROP), **Zero-Trust Field Force GPS/PWA** (Geo-OTP & conveyance), **Produce Quality Vision AI** (512D HSV + GLCM), **Urban Mobility Fleet AI** | **Operations Suite** (₹9,999/mo · $129 — Clusters 3+4) |
+| **Cluster 4 — Governance, Trust & Autonomous Scale** | **ECDSA NIST P-256 Merkle Trust Ledger**, Owner HITL Approval Gates, Emergency Kill-Switches, Strict BYOK Gemini Isolation, P5–P8 Scale | **Business Pro** (₹17,999/mo · $229) & **Enterprise** (₹44,999/mo · $549 — All 4 Clusters) |
+
+**Verified Production Engineering Milestones:**
+* **773+ Automated Tests Passing** across P1–P8, commercial billing, RBAC security, sovereign checkout, and SEO/AIO regression suites — full 4-phase System QA Audit signed off.
+* **AFW DirectPay Live Settlement**: ISO-compliant SVG UPI QR codes, Web3 USDC rails, Bank Wire invoices, and automated tenant workspace auto-provisioning.
+* **95/100 Technical SEO & AIO Stack**: Public SSR homepage, `/llms.txt` & `/llms-full.txt`, unified Schema.org `@graph` with `sameAs` entity linking, `FAQPage` rich snippets, and Google Search Console verified (`30` canonical URLs discovered).
+
+```text
+┌───────────────────────────────────────────────────────────────────────────────────┐
+│                   ASKFORWRITE AI COMPANY OS  •  os.askforwrite.com                │
+│      4 Functional AI Clusters  •  HITL Governance  •  Strict BYOK Multi-Tenant    │
+└───────────────────────────────────────────────────────────────────────────────────┘
+                                         │
+       ┌─────────────────────────────────┼─────────────────────────────────┐
+       ▼                                 ▼                                 ▼
+┌─────────────────────────┐  ┌─────────────────────────┐  ┌─────────────────────────┐
+│ Growth & Vertical AI    │  │ AFW DirectPay (0% Fee)  │  │ NIST P-256 Trust Ledger │
+├─────────────────────────┤  ├─────────────────────────┤  ├─────────────────────────┤
+│ • SEO/GEO & Pixel AI    │  │ • ISO UPI QR (INR)      │  │ • Immutable Merkle DAG  │
+│ • 24/7 AI Sales Closer  │  │ • Web3 USDC (Poly/Base) │  │ • Owner HITL Gates      │
+│ • StockSense Warehouse  │  │ • ICICI Bank Wire       │  │ • Emergency Kill-Switch │
+│ • Field GPS & Vision AI │  │ • Razorpay & PayPal     │  │ • Strict BYOK Privacy   │
+└─────────────────────────┘  └─────────────────────────┘  └─────────────────────────┘
+```
+
+---
+
+### 🌐 Live Ecosystem & Web Properties
+
+| Property | Live URL | Core Focus |
+|---|---|---|
+| **AskforWrite AI Company OS** | [os.askforwrite.com](https://os.askforwrite.com/) | Governed Multi-Agent Business OS, Clustered Subscriptions & Vertical AI Suites |
+| **Personal Portfolio & Dossier** | [vipulchobisa-aiops.github.io/personal-portfolio-web](https://vipulchobisa-aiops.github.io/personal-portfolio-web/) | Interactive Case Studies, Operations Blueprints, Research Archive & Credentials |
+| **AskforWrite Main Portal** | [askforwrite.com](https://askforwrite.com/) | Flagship Editorial, AI & Digital Content Portal (Schema.org `FAQPage` Verified) |
+| **AskforWrite India** | [askforwrite.in](https://askforwrite.in/) | Regional Operations, Sports Analytics & Community Publishing |
+| **Ask4Write Educational** | [ask4write.com](https://ask4write.com/) | Management Guides, Academic Intelligence & Research Support |
+| **AskforWrite Technology** | [askforwrite.info](https://askforwrite.info/) | Deep-Tech Research across AI Models, Blockchain & Systems Architecture |
+
+---
+
+### 🎓 Credentials & Enterprise Registration
+
+* 🎓 **B.Tech in Computer Engineering** — Systems architecture, networking algorithms, distributed databases, and data modeling.
+* 🎓 **MBA in Operations & Production Management** — Industrial operations, EOQ/ROP inventory planning, spatial warehouse layout, and queue optimization.
+* 🏛️ **Registered MSME Enterprise — ASKFORWRITE** — Ministry of Micro, Small & Medium Enterprises, Government of India (**Udyam Registration: `UDYAM-RJ-14-0018404`**, Udaipur, Rajasthan).
 
 ---
 
@@ -74,14 +95,14 @@ I actively own, operate, and syndicate high-impact digital properties powered by
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Google%20Gemini%202.5-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Gemini AI" />
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />
-  <img src="https://img.shields.io/badge/Alembic-2B2B2B?style=for-the-badge" alt="Alembic" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Web3_EVM_Solana-F16822?style=for-the-badge&logo=ethereum&logoColor=white" alt="Web3" />
-  <img src="https://img.shields.io/badge/Cryptography-NIST_P--256-4A154B?style=for-the-badge" alt="Cryptography" />
+  <img src="https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Google%20Gemini%20BYOK-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Gemini AI" />
+  <img src="https://img.shields.io/badge/PostgreSQL%20%2F%20Neon-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/SQLAlchemy%20%2B%20Alembic-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />
+  <img src="https://img.shields.io/badge/Docker%20%2F%20Render-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Web3_USDC_EVM_Solana-F16822?style=for-the-badge&logo=ethereum&logoColor=white" alt="Web3" />
+  <img src="https://img.shields.io/badge/ECDSA_NIST_P--256-4A154B?style=for-the-badge" alt="Cryptography" />
 </p>
 
 ---
@@ -97,6 +118,7 @@ I actively own, operate, and syndicate high-impact digital properties powered by
 
 ### 📬 Connect With Me
 
-* 🌐 **Company Website**: [https://askforwrite.in](https://askforwrite.in)
-* 💼 **Email**: [info@askforwrite.in](mailto:info@askforwrite.in) | [contact@askforwrite.in](mailto:contact@askforwrite.in)
+* 🚀 **Live AI Company OS**: [https://os.askforwrite.com](https://os.askforwrite.com/)
+* 🌐 **Personal Portfolio**: [https://vipulchobisa-aiops.github.io/personal-portfolio-web/](https://vipulchobisa-aiops.github.io/personal-portfolio-web/)
+* 💼 **Email**: [info@askforwrite.in](mailto:info@askforwrite.in) | [vipulchobisa@gmail.com](mailto:vipulchobisa@gmail.com)
 * 🐙 **GitHub**: [@VipulChobisa-AIOps](https://github.com/VipulChobisa-AIOps)
