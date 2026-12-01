@@ -20,7 +20,7 @@
 I am an **AI-Ops Systems Architect, Full-Stack Software Engineer, and Operations Strategist** (**B.Tech in Computer Engineering** + **MBA in Operations & Production Management**). I design, build, and deploy governed multi-agent enterprise AI operating systems, zero-fee sovereign payment rails, vertical supply-chain AI engines, and answer-engine-optimized digital ecosystems.
 
 * 🚀 **Founder & Chief AI Systems Architect** at **[ASKFORWRITE](https://os.askforwrite.com/)** (Registered MSME, Government of India — `UDYAM-RJ-14-0018404`).
-* 🧠 **Architect of AskforWrite AI Company OS (Live Production)**: Governed multi-agent B2B & SMB operating system spanning **4 functional AI clusters**, **5 clustered subscription tiers**, **16 modular commercial SKUs**, and **5 production vertical AI engines**.
+* 🧠 **Architect of AskforWrite AI Company OS (Live Production)**: Governed multi-agent B2B & SMB operating system spanning **4 functional AI clusters**, **Waves 1–3 Internal Company OS Workplace**, **18 registered services**, **39 specialist AI agents**, and a **5-Plane LangGraph Process Tree**.
 * 🏛️ **Creator of AFW DirectPay (0% Gateway Fee)**: ISO/IEC 18004 Instant UPI QR (`ask4write@icici`), Direct ICICI Bank Wire proformas, and self-custodial Web3 USDC/USDT settlements (Polygon, Base, Solana) alongside Razorpay & PayPal.
 * 🔐 **Cryptographic AI Governance & Strict BYOK Isolation**: Human-in-the-Loop (HITL) approval gates, emergency kill-switches, multi-tenant `org_id` RBAC isolation, zero-markup BYOK Gemini isolation, and an **ECDSA NIST P-256 Merkle Trust Ledger**.
 * 🌐 **2026 SEO / AIO / GEO Engineering**: Google Search Console verified (`30/30` canonical sitemap URLs), public SSR landing architecture, `/llms.txt` + `/llms-full.txt`, and unified Schema.org `@graph` across the AskforWrite web ecosystem.
@@ -39,13 +39,13 @@ An end-to-end, production-verified multi-agent Company OS deployed live on Rende
 
 | Capability Cluster | Production Engines & Deliverables | Subscription Tier Mapping |
 |---|---|---|
-| **Cluster 1 — Content, SEO & Creative Studio** | 4-Site WordPress HITL SEO/GEO Copilot, Pixel AI Creative Studio (1:1 / 9:16 / 16:9), Omnichannel 7-Channel Campaigns, ASK4 Research | **Launch** (₹2,999/mo · $39) |
+| **Cluster 1 — Content, SEO & Digital QA** | 4-Site WordPress HITL SEO/GEO Copilot, Anti-Slop Digital QA Benchmark & Signed Review Receipts, Omnichannel 7-Channel Campaigns, ASK4 Research | **Launch** (₹2,999/mo · $39) |
 | **Cluster 2 — Sales, Discovery & AI Closer** | Keyless Live SMB Discovery, 60-Second Opportunity Gap Scanner, Evidence Briefs, 24/7 WhatsApp & Web AI Sales Closer | **Growth Suite** (₹6,999/mo · $89 — Clusters 1+2) |
-| **Cluster 3 — Field Ops, Logistics & Vertical AI** | **Warehouse StockSense AI** (ABC-XYZ/EOQ/ROP), **Zero-Trust Field Force GPS/PWA** (Geo-OTP & conveyance), **Produce Quality Vision AI** (512D HSV + GLCM), **Urban Mobility Fleet AI** | **Operations Suite** (₹9,999/mo · $129 — Clusters 3+4) |
-| **Cluster 4 — Governance, Trust & Autonomous Scale** | **ECDSA NIST P-256 Merkle Trust Ledger**, Owner HITL Approval Gates, Emergency Kill-Switches, Strict BYOK Gemini Isolation, P5–P8 Scale | **Business Pro** (₹17,999/mo · $229) & **Enterprise** (₹44,999/mo · $549 — All 4 Clusters) |
+| **Cluster 3 — Field Ops, WMS & Company OS Workplace (Waves 1–3)** | **FieldGuard GPS/OCR/GSTIN**, **StockSense WMS & Cold-Chain IoT/3PL**, **Workplace Ops Chat & Shared Inbox**, **2-Way WhatsApp Approvals**, **Procure-to-Pay 3-Way Match**, **People Ops Lite**, **Internal Helpdesk & Living SOPs** | **Operations Suite** (₹9,999/mo · $129 — Clusters 3+4) |
+| **Cluster 4 — Governance, Trust & 5-Plane LangGraph** | **ECDSA NIST P-256 Trust Chain & Offline Auditor Kit**, **AFW Vault DR**, **5-Plane LangGraph + 39 Agents + 8 LangChain-Core Tools**, Owner HITL Gates, Strict BYOK Gemini Isolation | **Business Pro** (₹17,999/mo · $229) & **Enterprise** (₹44,999/mo · $549 — All 4 Clusters) |
 
 **Verified Production Engineering Milestones:**
-* **773+ Automated Tests Passing** across P1–P8, commercial billing, RBAC security, sovereign checkout, and SEO/AIO regression suites — full 4-phase System QA Audit signed off.
+* **870+ Automated Tests Passing** across P0–P8, Waves 1–3 Workplace/P2P/People Ops/Living SOPs, FieldGuard, StockSense WMS, RBAC security, sovereign checkout, and 5-Plane LangGraph orchestration — zero Bandit Medium/High alerts and 123-table Neon PostgreSQL zero-drift parity.
 * **AFW DirectPay Live Settlement**: ISO-compliant SVG UPI QR codes, Web3 USDC rails, Bank Wire invoices, and automated tenant workspace auto-provisioning.
 * **95/100 Technical SEO & AIO Stack**: Public SSR homepage, `/llms.txt` & `/llms-full.txt`, unified Schema.org `@graph` with `sameAs` entity linking, `FAQPage` rich snippets, and Google Search Console verified (`30` canonical URLs discovered).
 
@@ -60,10 +60,10 @@ An end-to-end, production-verified multi-agent Company OS deployed live on Rende
 ┌─────────────────────────┐  ┌─────────────────────────┐  ┌─────────────────────────┐
 │ Growth & Vertical AI    │  │ AFW DirectPay (0% Fee)  │  │ NIST P-256 Trust Ledger │
 ├─────────────────────────┤  ├─────────────────────────┤  ├─────────────────────────┤
-│ • SEO/GEO & Pixel AI    │  │ • ISO UPI QR (INR)      │  │ • Immutable Merkle DAG  │
-│ • 24/7 AI Sales Closer  │  │ • Web3 USDC (Poly/Base) │  │ • Owner HITL Gates      │
-│ • StockSense Warehouse  │  │ • ICICI Bank Wire       │  │ • Emergency Kill-Switch │
-│ • Field GPS & Vision AI │  │ • Razorpay & PayPal     │  │ • Strict BYOK Privacy   │
+│ • SEO/GEO & Digital QA  │  │ • ISO UPI QR (INR)      │  │ • ECDSA P-256 + VaultDR │
+│ • Workplace & 3-Way P2P │  │ • ICICI Bank Wire       │  │ • 5-Plane LangGraph OS  │
+│ • StockSense & FieldOps │  │ • Razorpay & PayPal     │  │ • Owner HITL KillSwitch │
+│ • People Ops & SOPs/IT  │  │ • NEFT & TallyPrime XML │  │ • Strict BYOK Privacy   │
 └─────────────────────────┘  └─────────────────────────┘  └─────────────────────────┘
 ```
 
